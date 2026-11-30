@@ -7,7 +7,7 @@
   "email": "amomentofpeacespa@yahoo.com",
   "bookingUrl": "https://amomentofpeace.noterro.com",
   "address": {
-    "street": "4720 International Pkwy",
+    "street": "4720 International Pkwy (Suite 11)",
     "city": "Sanford",
     "state": "FL",
     "zip": "32771"
@@ -82,5 +82,10 @@
     "Mention your training, your approach, and who you like to work with, such as athletes, desk workers or people with chronic pain."
   ],
   "policies": "Please arrive 5 minutes early. 24 hours notice is appreciated for cancellations.",
-  "announcements": []
+  "announcements": [
+    {
+      "title": "Closed For Christmas",
+      "message": "Will be closed December 25th"
+    }
+  ]
 }
