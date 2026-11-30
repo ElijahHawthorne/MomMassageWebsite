@@ -14,31 +14,67 @@
   },
   "serviceArea": "Serving Sanford, Lake Mary and the greater Orlando area.",
   "hours": [
-    { "days": "Monday to Friday", "time": "Coming Soon" },
-    { "days": "Saturday", "time": "Coming Soon" },
-    { "days": "Sunday", "time": "Coming Soon" }
+    {
+      "days": "Monday to Friday",
+      "time": "Coming Soon"
+    },
+    {
+      "days": "Saturday",
+      "time": "Coming Soon"
+    },
+    {
+      "days": "Sunday",
+      "time": "Coming Soon"
+    }
   ],
   "services": [
     {
       "name": "Swedish Massage",
       "description": "Gentle, flowing strokes to ease tension and promote relaxation.",
       "prices": [
-        { "length": "60 min", "price": "$80" },
-        { "length": "90 min", "price": "$115" }
+        {
+          "length": "60 min",
+          "price": "$80"
+        },
+        {
+          "length": "90 min",
+          "price": "$115"
+        }
       ]
     },
     {
       "name": "Deep Tissue Massage",
       "description": "Firm pressure that targets chronic tightness and sore muscles.",
       "prices": [
-        { "length": "60 min", "price": "$95" },
-        { "length": "90 min", "price": "$135" }
+        {
+          "length": "60 min",
+          "price": "$95"
+        },
+        {
+          "length": "90 min",
+          "price": "$135"
+        }
       ]
     },
     {
       "name": "Prenatal Massage",
       "description": "Supportive, comfortable care for expecting mothers.",
-      "prices": [{ "length": "60 min", "price": "$90" }]
+      "prices": [
+        {
+          "length": "60 min",
+          "price": "$90"
+        }
+      ]
+    },
+    {
+      "name": "Uppercut",
+      "description": "Uppercut from the ground",
+      "prices": [
+        {
+          "length": "4 sec",
+          "price": "$0"
+        }
+      ]
     }
   ],
   "about": [
