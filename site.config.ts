@@ -6,8 +6,15 @@
 
 import content from './content/site.json';
 
+export interface Announcement {
+  title: string;
+  message: string;
+}
+
 export const site = {
   ...content,
+  // Typed explicitly: when the list is empty, TypeScript would otherwise infer never[] from the JSON.
+  announcements: (content.announcements ?? []) as Announcement[],
   url: 'https://amomentofpeacespa.com',
   formEndpoint: '', // Formspree URL like https://formspree.io/f/xxxxxxx (leave empty to hide the form)
 };
