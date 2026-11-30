@@ -44,7 +44,23 @@ export default function Home() {
       </header>
 
       <main id="main">
-        
+        {site.announcements.length > 0 && (
+          <section aria-labelledby="announcements-title" className="border-b border-gold-200 bg-gold-100">
+            <div className="mx-auto max-w-5xl space-y-3 px-4 py-4">
+              <h2 id="announcements-title" className="sr-only">Announcements</h2>
+              {site.announcements.map((a, i) => (
+                <div key={i} className="flex gap-3">
+                  <span aria-hidden="true" className="mt-2 h-2 w-2 shrink-0 rounded-full bg-lavender-700" />
+                  <div>
+                    <p className="font-semibold text-lavender-900">{a.title}</p>
+                    <p className="whitespace-pre-line text-lavender-800">{a.message}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
+
         <section id="top" className="relative">
           <PhotoSlideshow
     images={['/images/pic1.jpeg', '/images/pic2.jpeg']}
