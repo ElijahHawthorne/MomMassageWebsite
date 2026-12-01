@@ -15,47 +15,11 @@
   "serviceArea": "Serving Sanford, Lake Mary and the greater Orlando area.",
   "hours": [
     {
-      "days": "Monday to Friday",
-      "time": "Coming Soon"
-    },
-    {
-      "days": "Saturday",
-      "time": "Coming Soon"
-    },
-    {
-      "days": "Sunday",
-      "time": "Coming Soon"
+      "days": "Monday Wednesday Thursday",
+      "time": "By Appointment Only"
     }
   ],
   "services": [
-    {
-      "name": "Swedish Massage",
-      "description": "Gentle, flowing strokes to ease tension and promote relaxation.",
-      "prices": [
-        {
-          "length": "60 min",
-          "price": "$80"
-        },
-        {
-          "length": "90 min",
-          "price": "$115"
-        }
-      ]
-    },
-    {
-      "name": "Deep Tissue Massage",
-      "description": "Firm pressure that targets chronic tightness and sore muscles.",
-      "prices": [
-        {
-          "length": "60 min",
-          "price": "$95"
-        },
-        {
-          "length": "90 min",
-          "price": "$135"
-        }
-      ]
-    },
     {
       "name": "Prenatal Massage",
       "description": "Supportive, comfortable care for expecting mothers.",
@@ -63,6 +27,26 @@
         {
           "length": "60 min",
           "price": "$90"
+        }
+      ]
+    },
+    {
+      "name": "Your Signature Moment",
+      "description": "A personalized therapeutic massage thoughtfully tailored to your body’s unique needs. Combining intentional relaxation with focused therapeutic techniques, this experience is designed to ease muscular tension, calm the nervous system, and restore a sense of balance.",
+      "prices": [
+        {
+          "length": "60 Min",
+          "price": "$130"
+        }
+      ]
+    },
+    {
+      "name": "Your Extended Moment",
+      "description": "An extended therapeutic experience for those seeking more comprehensive care. With additional time to address areas of tension, explore deeper therapeutic work, and allow the nervous system to settle, this unhurried experience invites you into a deeper state of relaxation and restoration.",
+      "prices": [
+        {
+          "length": "100 Min",
+          "price": "$250"
         }
       ]
     }
