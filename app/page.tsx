@@ -86,9 +86,14 @@ export default function Home() {
 
         <section id="services" className="mx-auto max-w-5xl px-4 py-16">
           <h2 className="section-title text-center">Your Experiences</h2>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {/* Centered wrapping row: same card widths as a 1/2/3-column grid, but an incomplete
+              last row (e.g. 2 services, or 4 on desktop) is centered instead of left-aligned. */}
+          <div className="mt-8 flex flex-wrap justify-center gap-6">
             {site.services.map((s) => (
-              <article key={s.name} className="rounded-xl border border-t-4 border-lilac border-t-mauve bg-mist p-6 shadow-sm">
+              <article
+                key={s.name}
+                className="w-full rounded-xl border border-t-4 border-lilac border-t-mauve bg-mist p-6 shadow-sm sm:w-[calc(50%-0.75rem)] lg:w-[calc(33.333%-1rem)]"
+              >
                 <h3 className="font-serif text-xl font-semibold">{s.name}</h3>
                 <p className="mt-2">{s.description}</p>
                 <ul className="mt-4 space-y-1 text-sm">
