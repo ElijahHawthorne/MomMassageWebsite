@@ -21,16 +21,6 @@
   ],
   "services": [
     {
-      "name": "Prenatal Massage",
-      "description": "Supportive, comfortable care for expecting mothers.",
-      "prices": [
-        {
-          "length": "60 min",
-          "price": "$90"
-        }
-      ]
-    },
-    {
       "name": "Your Signature Moment",
       "description": "A personalized therapeutic massage thoughtfully tailored to your body’s unique needs. Combining intentional relaxation with focused therapeutic techniques, this experience is designed to ease muscular tension, calm the nervous system, and restore a sense of balance.",
       "prices": [
