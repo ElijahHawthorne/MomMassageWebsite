@@ -4,4 +4,11 @@
 
 html { scroll-behavior: smooth; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { @apply bg-gold-50 text-lavender-900 antialiased; }
+body { @apply bg-mist text-plum antialiased; }
+
+@layer components {
+  /* Section headings: plum serif with a short slate accent bar underneath. */
+  .section-title { @apply font-serif text-3xl font-semibold text-plum; }
+  .section-title::after { content: ''; @apply mt-3 block h-1 w-16 rounded-full bg-slate; }
+  .section-title.text-center::after { @apply mx-auto; }
+}

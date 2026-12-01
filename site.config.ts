@@ -15,6 +15,8 @@ export const site = {
   ...content,
   // Typed explicitly: when the list is empty, TypeScript would otherwise infer never[] from the JSON.
   announcements: (content.announcements ?? []) as Announcement[],
+  // Paragraphs shown under the service cards; hidden when empty.
+  servicesStatement: (content.servicesStatement ?? []) as string[],
   url: 'https://amomentofpeacespa.com',
   formEndpoint: '', // Formspree URL like https://formspree.io/f/xxxxxxx (leave empty to hide the form)
 };
