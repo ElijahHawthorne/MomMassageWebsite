@@ -15,7 +15,15 @@
   "serviceArea": "Serving Sanford, Lake Mary and the greater Orlando area.",
   "hours": [
     {
-      "days": "Monday Wednesday Thursday",
+      "days": "Monday",
+      "time": "By Appointment Only"
+    },
+    {
+      "days": "Wednesday",
+      "time": "By Appointment Only"
+    },
+    {
+      "days": "Thursday",
       "time": "By Appointment Only"
     }
   ],
