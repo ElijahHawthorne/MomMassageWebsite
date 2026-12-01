@@ -65,21 +65,11 @@
           "price": "$90"
         }
       ]
-    },
-    {
-      "name": "Uppercut",
-      "description": "Uppercut from the ground",
-      "prices": [
-        {
-          "length": "4 sec",
-          "price": "$0"
-        }
-      ]
     }
   ],
   "about": [
-    "Share a short, warm introduction here: who you are, how long you have practiced, and what a visit feels like.",
-    "Mention your training, your approach, and who you like to work with, such as athletes, desk workers or people with chronic pain."
+    "A Moment of Peace was created to offer more than relaxation. Every experience is thoughtfully tailored to you, honoring what your body needs and giving your mind the space to unwind. A private sanctuary where you can slow down, release tension, and reconnect with yourself.",
+    "My approach combines therapeutic massage with intentional relaxation, recognizing the important connection between the body and nervous system. Rather than following a predetermined routine, I customize each session to address your individual concerns, whether you're seeking relief from muscular tension, everyday stress, or simply a moment to yourself."
   ],
   "policies": "Please arrive 5 minutes early. 24 hours notice is appreciated for cancellations.",
   "announcements": []
