@@ -2,6 +2,7 @@ import { site } from '@/site.config';
 import JsonLd from '@/components/JsonLd';
 import ContactForm from '@/components/ContactForm';
 import PhotoSlideshow from '@/components/PhotoSlideshow';
+import { getSlideshowImages } from '@/lib/slideshow';
 
 
 const tel = site.phone.replace(/[^\d+]/g, '');
@@ -62,7 +63,7 @@ export default function Home() {
 
         <section id="top" className="relative">
           <PhotoSlideshow
-    images={['/images/pic1.jpeg', '/images/pic2.jpeg']}
+    images={getSlideshowImages()}
   />
             <div className="relative z-10 mx-auto max-w-5xl px-4 py-20 text-center text-white sm:py-28">
     <h1 className="font-serif text-4xl font-semibold sm:text-5xl">{site.tagline}</h1>
