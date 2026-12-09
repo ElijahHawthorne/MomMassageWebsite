@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 
 export default function PhotoSlideshow({
   images,
-  intervalMs = 6000,
+  intervalMs = 7000,
 }: {
   images: string[];
   intervalMs?: number;
@@ -19,7 +19,8 @@ export default function PhotoSlideshow({
   }, [images.length, intervalMs]);
 
   return (
-    <div className="absolute inset-0 overflow-hidden" aria-hidden="true">
+    // bg-plum is the fallback if the slideshow folder is empty, so the white hero text stays readable.
+    <div className="absolute inset-0 overflow-hidden bg-plum" aria-hidden="true">
       {images.map((src, i) => (
         <div
           key={src}
